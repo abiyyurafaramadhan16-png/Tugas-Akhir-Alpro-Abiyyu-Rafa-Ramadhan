@@ -36,19 +36,19 @@ void urutkan_barang(int nomor[], int jenis[], float berat[], int jumlah) {
     int temp_int;
     float temp_float;
     for (i = 0; i < jumlah - 1; i++) {
-        for (j = 0; j < jumlah - 1 - i; j++) {
-            if (berat[j] < berat[j + 1]) {
-                temp_int = nomor[j];
-                nomor[j] = nomor[j + 1];
-                nomor[j + 1] = temp_int;
+    for (j = 0; j < jumlah - 1 - i; j++) {
+        if (berat[j] < berat[j + 1]) {
+            temp_int = nomor[j];
+            nomor[j] = nomor[j + 1];
+            nomor[j + 1] = temp_int;
 
-                temp_int = jenis[j];
-                jenis[j] = jenis[j + 1];
-                jenis[j + 1] = temp_int;
+            temp_int = jenis[j];
+            jenis[j] = jenis[j + 1];
+            jenis[j + 1] = temp_int;
 
-                temp_float = berat[j];
-                berat[j] = berat[j + 1];
-                berat[j + 1] = temp_float;
+            temp_float = berat[j];
+            berat[j] = berat[j + 1];
+            berat[j + 1] = temp_float;
             }
         }
     }
