@@ -82,12 +82,8 @@ int main() {
     float total;
     float kelebihan;
     int pilih;
-    int i;
     int dicari;
     int hasil;
-
-    int jenis_contoh[6] = {2, 1, 3, 4, 5, 1};
-    float berat_contoh[6] = {1.8, 6.5, 4.2, 5.0, 3.0, 2.0};
 
     do {
         printf("\n=== PENGECEK BAGASI PULANG KAMPUNG ===\n");
@@ -96,12 +92,11 @@ int main() {
         printf("3. Cek bagasi\n");
         printf("4. Urutkan barang (terberat)\n");
         printf("5. Cari barang (jenis)\n");
-        printf("6. Isi data contoh\n");
         printf("0. Keluar\n");
         printf("Pilih menu: ");
-        while (scanf("%d", &pilih) != 1 || pilih < 0 || pilih > 6) {
+        while (scanf("%d", &pilih) != 1 || pilih < 0 || pilih > 5) {
             while (getchar() != '\n') { }
-            printf("Menu salah! Pilih 0 sampai 6: ");
+            printf("Menu salah! Pilih 0 sampai 5: ");
         }
 
         if (pilih == 1) {
@@ -177,20 +172,6 @@ int main() {
                 if (hasil == 0) {
                     printf("Tidak ada barang jenis itu.\n");
                 }
-            }
-        } else if (pilih == 6) {
-            if (jumlah != 0) {
-                printf("Data contoh hanya bisa diisi kalau data masih kosong.\n");
-            } else {
-                for (i = 0; i < 6; i++) {
-                    nomor[i] = i + 1;
-                    jenis[i] = jenis_contoh[i];
-                    berat[i] = berat_contoh[i];
-                }
-                jumlah = 6;
-                batas = 20;
-                tarif = 50000;
-                printf("6 barang contoh sudah diisi (batas 20 kg, tarif Rp 50000 per kg).\n");
             }
         }
     } while (pilih != 0);
